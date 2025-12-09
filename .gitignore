@@ -1,0 +1,31 @@
+# Environment files
+.env
+.env.local
+
+# Foundry cache & artifacts
+cache/
+out/
+broadcast/*/dry-run/
+
+# Node modules (if any)
+node_modules/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local documentation (keep locally, not on GitHub)
+DEPLOYMENT.md
+DEPLOYMENT_PREPARATION.md
+MAINNET_SAFETY_CHECKLIST.md
+MAINNET_TEST_COMMANDS.md
+TEST_EXECUTION_REPORT.md
+VERIFICATION_GUIDE.md
+VAULTS_STRATEGY.md

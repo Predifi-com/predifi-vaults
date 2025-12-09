@@ -1,0 +1,130 @@
+{
+  "network": "ink-mainnet",
+  "chainId": "TBD",
+  "rpcUrl": "https://rpc-gel.inkonchain.com",
+  "explorer": "https://explorer.inkonchain.com",
+  
+  "pythFeeds": {
+    "USDC_USD": {
+      "feedId": "0xeaa020c61cc479712813461ce153894a96a6c00b21ed0cfc2798d1f9a9e9c94a",
+      "decimals": 8,
+      "maxBpsDelta": 200,
+      "minUpdateDelay": 60,
+      "updateThreshold": 20,
+      "type": "stablecoin"
+    },
+    "USDT0_USD": {
+      "feedId": "0xcfc1303ea9f083b1b4f99e1369fb9d2611f3230d5ea33a6abf2f86071c089fdc",
+      "decimals": 8,
+      "maxBpsDelta": 200,
+      "minUpdateDelay": 60,
+      "updateThreshold": 20,
+      "type": "stablecoin"
+    },
+    "USDG_USD": {
+      "feedId": "0xdaa58c6a3ce7d4b9c46c32a6e646012c17c4a2b24c08dd8c5e476118b855a7da",
+      "decimals": 8,
+      "maxBpsDelta": 200,
+      "minUpdateDelay": 60,
+      "updateThreshold": 20,
+      "type": "stablecoin"
+    },
+    "SOLVBTC_USD": {
+      "feedId": "0xf253cf87dc7d5ed5aa14cba5a6e79aee8bcfaef885a0e1b807035a0bbecc36fa",
+      "decimals": 8,
+      "maxBpsDelta": 1000,
+      "minUpdateDelay": 60,
+      "updateThreshold": 50,
+      "type": "btc_derivative"
+    },
+    "KBTC_USD": {
+      "feedId": "0xb04edaa5eba1fb048c18b727466681894f0ab21dd89643432af0277162dedb6d",
+      "decimals": 8,
+      "maxBpsDelta": 1000,
+      "minUpdateDelay": 60,
+      "updateThreshold": 50,
+      "type": "btc_derivative"
+    },
+    "WETH_USD": {
+      "feedId": "0x9d4294bbcd1174d6f2003ec365831e64cc31d9f6f15a2b85399db8d5000960f6",
+      "decimals": 8,
+      "maxBpsDelta": 1000,
+      "minUpdateDelay": 60,
+      "updateThreshold": 50,
+      "type": "eth_derivative"
+    },
+    "WEETH_USD": {
+      "feedId": "0x9ee4e7c60b940440a261eb54b6d8149c23b580ed7da3139f7f08f4ea29dad395",
+      "decimals": 8,
+      "maxBpsDelta": 1000,
+      "minUpdateDelay": 60,
+      "updateThreshold": 50,
+      "type": "eth_derivative"
+    },
+    "ezETH_USD": {
+      "feedId": "0x06c217a791f5c4f988b36629af4cb88fad827b2485400a358f3b02886b54de92",
+      "decimals": 8,
+      "maxBpsDelta": 1000,
+      "minUpdateDelay": 60,
+      "updateThreshold": 50,
+      "type": "eth_derivative"
+    }
+  },
+
+  "inkTokens": {
+    "USDC": {
+      "address": "0x2D270e6886d130D724215A266106e6832161EAEd",
+      "decimals": 6,
+      "marketCap": "$78.13B",
+      "holders": 3110
+    },
+    "USDT0": {
+      "address": "0x0200C29006150606B650577BBE7B6248F58470c1",
+      "decimals": 6,
+      "marketCap": "$3.94B",
+      "holders": 41756
+    },
+    "USDG": {
+      "address": "0xe343167631d89B6Ffc58B88d6b7fB0228795491D",
+      "decimals": 18,
+      "marketCap": "$1.37B",
+      "holders": 2640
+    },
+    "WEETH": {
+      "address": "0xA3D68b74bF0528fdD07263c60d6488749044914b",
+      "decimals": 18,
+      "marketCap": "$7.76B",
+      "holders": 35
+    },
+    "SOLVBTC": {
+      "address": "0xaE4EFbc7736f963982aACb17EFA37fCBAb924cB3",
+      "decimals": 18,
+      "marketCap": "$993M",
+      "holders": 101
+    },
+    "KBTC": {
+      "address": "0x73E0C0d45E048D25Fc26Fa3159b0aA04BfA4Db98",
+      "decimals": 8,
+      "marketCap": "$167M",
+      "holders": 9896
+    },
+    "ezETH": {
+      "address": "TBD",
+      "decimals": 18,
+      "marketCap": "N/A",
+      "holders": 0
+    },
+    "WETH": {
+      "address": "TBD",
+      "decimals": 18,
+      "marketCap": "N/A",
+      "holders": 0
+    }
+  },
+
+  "deployment": {
+    "owner": "0x9bC9DFFDa9354EA494661d594c358a89BE0eDc97",
+    "feeRecipient": "TBD",
+    "curator": "TBD"
+  }
+}

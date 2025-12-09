@@ -1,0 +1,64 @@
+{
+  "network": "sepolia",
+  "feeds": [
+    {
+      "name": "WBTC_USD",
+      "maxBpsDelta": 1000,
+      "minUpdateDelay": 60,
+      "description": "Bitcoin price feed - 10% max deviation, 1 min update delay"
+    },
+    {
+      "name": "ETH_USD",
+      "maxBpsDelta": 1000,
+      "minUpdateDelay": 60,
+      "description": "Ethereum price feed - 10% max deviation, 1 min update delay"
+    },
+    {
+      "name": "USDT_USD",
+      "maxBpsDelta": 200,
+      "minUpdateDelay": 60,
+      "description": "Tether price feed - 2% max deviation, 1 min update delay"
+    },
+    {
+      "name": "USDC_USD",
+      "maxBpsDelta": 200,
+      "minUpdateDelay": 60,
+      "description": "USDC price feed - 2% max deviation, 1 min update delay"
+    }
+  ],
+  "oracles": [
+    {
+      "name": "WBTC_USDT",
+      "baseFeed1": "WBTC_USD",
+      "baseFeed2": null,
+      "baseTokenDecimals": 8,
+      "quoteFeed1": "USDT_USD",
+      "quoteFeed2": null,
+      "quoteTokenDecimals": 6,
+      "priceFeedMaxAge": 300,
+      "description": "WBTC/USDT oracle - 5 min staleness"
+    },
+    {
+      "name": "ETH_USDC",
+      "baseFeed1": "ETH_USD",
+      "baseFeed2": null,
+      "baseTokenDecimals": 18,
+      "quoteFeed1": "USDC_USD",
+      "quoteFeed2": null,
+      "quoteTokenDecimals": 6,
+      "priceFeedMaxAge": 300,
+      "description": "ETH/USDC oracle - 5 min staleness"
+    },
+    {
+      "name": "WBTC_ETH",
+      "baseFeed1": "WBTC_USD",
+      "baseFeed2": null,
+      "baseTokenDecimals": 8,
+      "quoteFeed1": "ETH_USD",
+      "quoteFeed2": null,
+      "quoteTokenDecimals": 18,
+      "priceFeedMaxAge": 300,
+      "description": "WBTC/ETH oracle - 5 min staleness"
+    }
+  ]
+}
