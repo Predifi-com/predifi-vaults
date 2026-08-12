@@ -11,7 +11,7 @@ workflow:
 fast_track:
   stage: validate
   script:
-    - docker run --rm -v "$CI_PROJECT_DIR:/work" -w /work ghcr.io/foundry-rs/foundry:stable fmt --check
+    - docker run --rm -v "$CI_PROJECT_DIR:/work" -w /work ghcr.io/foundry-rs/foundry:stable forge fmt --check
 full_ci:
   stage: test
   needs: [fast_track]
@@ -20,8 +20,8 @@ full_ci:
     - if: '$CI_PIPELINE_SOURCE == "schedule"'
     - if: '$CI_PIPELINE_SOURCE == "web"'
   script:
-    - docker run --rm -v "$CI_PROJECT_DIR:/work" -w /work ghcr.io/foundry-rs/foundry:stable build
-    - docker run --rm -v "$CI_PROJECT_DIR:/work" -w /work ghcr.io/foundry-rs/foundry:stable test
+    - docker run --rm -v "$CI_PROJECT_DIR:/work" -w /work ghcr.io/foundry-rs/foundry:stable forge build
+    - docker run --rm -v "$CI_PROJECT_DIR:/work" -w /work ghcr.io/foundry-rs/foundry:stable forge test
 mirror_github:
   stage: mirror
   needs: [full_ci]
