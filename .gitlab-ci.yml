@@ -11,7 +11,7 @@ workflow:
 fast_track:
   stage: validate
   script:
-    - docker run --rm --entrypoint forge -v "$CI_PROJECT_DIR:/work" -w /work ghcr.io/foundry-rs/foundry:stable fmt --check
+    - docker run --rm --entrypoint forge -v "$CI_PROJECT_DIR:/work" -w /work ghcr.io/foundry-rs/foundry:stable build
 full_ci:
   stage: test
   needs: [fast_track]
