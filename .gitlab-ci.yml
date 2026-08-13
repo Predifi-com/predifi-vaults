@@ -14,11 +14,12 @@ workflow:
     - if: '$CI_PIPELINE_SOURCE == "web"'
 fast_track:
   stage: validate
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
   script:
     - docker run --rm --user "$(id -u):$(id -g)" -e HOME=/tmp --entrypoint forge -v "$CI_PROJECT_DIR:/work" -w /work ghcr.io/foundry-rs/foundry:stable build
 full_ci:
   stage: test
-  needs: [fast_track]
   rules:
     - if: '$CI_COMMIT_REF_PROTECTED == "true"'
     - if: '$CI_PIPELINE_SOURCE == "schedule"'
